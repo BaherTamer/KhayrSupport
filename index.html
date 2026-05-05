@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Khayr Support</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --text: #1C1C1E;
+        --muted: #8E8E93;
+        --bg: #F2F2F9;
+        --card: #ffffff;
+        --accent: #5A6EFF;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        line-height: 1.6;
+        font-family: -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, sans-serif;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+      }
+
+      .wrap {
+        width: 100%;
+        max-width: 760px;
+        padding: 20px;
+      }
+
+      .card {
+        background: var(--card);
+        border-radius: 16px;
+        padding: 24px;
+      }
+
+      h1 {
+        margin: 0 0 12px;
+        font-size: 2.2rem;
+        background: linear-gradient(to bottom, #96A2FF, #5A6EFF);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      p {
+        margin-bottom: 16px;
+        color: var(--text);
+      }
+
+      label {
+        display: block;
+        margin: 12px 0 6px;
+        color: var(--text);
+        font-size: 0.9rem;
+      }
+
+      input, textarea {
+        width: 100%;
+        padding: 10px;
+        border-radius: 10px;
+        border: 1px solid #ddd;
+        font-size: 0.95rem;
+        font-family: inherit;
+        box-sizing: border-box;
+      }
+
+      textarea {
+        min-height: 120px;
+        resize: vertical;
+      }
+
+      button {
+        margin-top: 16px;
+        background: var(--accent);
+        color: white;
+        border: none;
+        padding: 12px 16px;
+        border-radius: 10px;
+        font-size: 1rem;
+        cursor: pointer;
+      }
+
+      button:hover {
+        opacity: 0.9;
+      }
+
+      .muted {
+        color: var(--muted);
+        font-size: 0.85rem;
+        margin-top: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="card">
+        <h1>Support</h1>
+
+        <p>If you have questions, feedback, or need help with Khayr, feel free to reach out.</p>
+
+        <form action="mailto:khayr.tasks@proton.me" method="post" enctype="text/plain">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+
+          <button type="submit">Send Message</button>
+        </form>
+
+        <p class="muted">
+          This will open your email app to send the message.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
